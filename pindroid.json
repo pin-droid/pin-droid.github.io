@@ -1,17 +1,17 @@
 {
     "current": {
-        "location": "berlin",
+        "location": "london",
         "year": "2026",
         "mediaFolder": "/media/droidcon-bugdroid-pins",
-        "submitFormUrl": "https://docs.google.com/forms/d/e/1FAIpQLSe9k09ZRvfUojstfQ1ibEM46T4_5FLDgEbvVBvwyZc82Fxfcg/viewform?usp=dialog&entry.2113672436=",
-        "publicUrl": "https://docs.google.com/spreadsheets/d/1tO6FA338d3iEbR1LZ367VMzrT_msU4kHTt8Bk4bveGw",
+        "submitFormUrl":"https://docs.google.com/forms/d/e/1FAIpQLSebkUZvhIiKfT6w8eOUMWSNwQ85zloyjT26rzRODPxnOxoOmQ/viewform?usp=dialog&entry.2113672436=",
+        "publicUrl":"https://docs.google.com/spreadsheets/d/1M01rY7dF37vYf14_9ur5tiwr6oJJM1vRGnMLnHrWV40",
         "statsBit": "gid=1572919526#gid=1572919526",
         "pinsBit": "gid=1871628007#gid=1871628007",
         "galleryBit": "gid=774482806#gid=774482806",
         "stillOutThereBit": "gid=1768651266#gid=1768651266",
         "eventsBit": "gid=1514313430#gid=1514313430",
         "scoresBit": "gid=0#gid=0",
-        "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdzgC3drNlB4sZqWzuA5tnDZUxl88E4E79sViN9WBohtsGxgw/viewform?usp=dialog",
+        "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLSf8dpS7rg-S_09dJMLsIuy2VcClc1YXLcl1QAQmwnmjnjwZMg/viewform?usp=dialog",
         "prizes": [
             {
                 "rank": 1,
@@ -40,6 +40,47 @@
         ]
     },
     "past": [
+
+        {
+            "location": "berlin",
+            "year": "2026",
+            "mediaFolder": "/media/droidcon-bugdroid-pins",
+            "submitFormUrl": "https://docs.google.com/forms/d/e/1FAIpQLSe9k09ZRvfUojstfQ1ibEM46T4_5FLDgEbvVBvwyZc82Fxfcg/viewform?usp=dialog&entry.2113672436=",
+            "publicUrl": "https://docs.google.com/spreadsheets/d/1tO6FA338d3iEbR1LZ367VMzrT_msU4kHTt8Bk4bveGw",
+            "statsBit": "gid=1572919526#gid=1572919526",
+            "pinsBit": "gid=1871628007#gid=1871628007",
+            "galleryBit": "gid=774482806#gid=774482806",
+            "stillOutThereBit": "gid=1768651266#gid=1768651266",
+            "eventsBit": "gid=1514313430#gid=1514313430",
+            "scoresBit": "gid=0#gid=0",
+            "registrationUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdzgC3drNlB4sZqWzuA5tnDZUxl88E4E79sViN9WBohtsGxgw/viewform?usp=dialog",
+            "prizes": [
+                {
+                    "rank": 1,
+                    "individual": true,
+                    "rankText": "1st",
+                    "link": "",
+                    "img": "prizes/space-shrunk.webp",
+                    "medalimg": "1st.png"
+                },
+                {
+                    "rank": 2,
+                    "individual": true,
+                    "rankText": "2nd",
+                    "link": "",
+                    "img": "prizes/dino-shrunk.webp",
+                    "medalimg": "2nd.png"
+                },
+                {
+                    "rank": 3,
+                    "individual": true,
+                    "rankText": "3rd",
+                    "link": "",
+                    "img": "prizes/copter-shrunk.webp",
+                    "medalimg": "3rd.png"
+                }
+            ]
+        },
         {
             "location": "orlando",
             "year": "2026",
